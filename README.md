@@ -349,7 +349,7 @@ No. Clients pay each invoice. WHMCS emails a payment link for each new invoice a
 
 ## Support
 
-- Website: [portal.hostgrow.in](https://portal.hostgrow.in/)
+- Website: [hostgrow.in](https://hostgrow.in/)
 - Phone / WhatsApp: +91 79054 45686
 - Bugs and feature requests: open an issue in this repository. Include your WHMCS and PHP versions, and the matching row from the Gateway Transaction Log (hide names, emails, phone numbers and keys).
 

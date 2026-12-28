@@ -1,0 +1,23 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "razorpay",
+  "license": "mit",
+  "category": "payments",
+  "description": {
+    "name": "Razorpay",
+    "tagline": "Accept UPI, cards, netbanking and wallets with Razorpay Checkout.",
+    "short": "Accept UPI, cards, netbanking and wallets with Razorpay Checkout.",
+    "long": "Razorpay popup checkout. Payment is verified on the server (HMAC signature + payment fetch) before the invoice is marked paid."
+  },
+  "support": {
+    "homepage": "https://razorpay.com/",
+    "docs_url": "https://razorpay.com/docs/"
+  },
+  "authors": [
+    {
+      "name": "Hostgrow",
+      "homepage": "https://portal.hostgrow.in/"
+    }
+  ]
+}
